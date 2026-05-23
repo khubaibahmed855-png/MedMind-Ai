@@ -1,0 +1,6 @@
+{
+  "name": "MediMind AI",
+  "description": "MediMind AI is a professional medical educational copilot designed to help MBBS, BS, BSN, Pharmacy, and other health sciences students with clinical reasoning, exam preparation, flashcards, MCQs, and smart anatomy learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

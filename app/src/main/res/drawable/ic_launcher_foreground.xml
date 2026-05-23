@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sophisticated, modern shadowed layer for depth -->
+    <path
+        android:fillColor="#1F000000"
+        android:pathData="M40,48 h10 v-10 c0,-1.7 1.3,-3 3,-3 h2 c1.7,0 3,1.3 3,3 v10 h10 c1.7,0 3,1.3 3,3 v2 c0,1.7 -1.3,3 -3,3 h-10 v10 c0,1.7 -1.3,3 -3,3 h-2 c-1.7,0 -3,-1.3 -3,-3 v-10 h-10 c-1.7,0 -3,-1.3 -3,-3 v-2 c0,-1.7 1.3,-3 3,-3 z" />
+        
+    <!-- Main High-Contrast Pristine White Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,46 h12 v-12 c0,-2.2 1.8,-4 4,-4 h4 c2.2,0 4,1.8 4,4 v12 h12 c2.2,0 4,1.8 4,4 v4 c0,2.2 -1.8,4 -4,4 h-12 v12 c0,2.2 -1.8,4 -4,4 h-4c-2.2,0 -4,-1.8 -4,-4 v-12 h-12 c-2.2,0 -4,-1.8 -4,-4 v-4 c0,-2.2 1.8,-4 4,-4 z" />
+        
+    <!-- Central Cyan AI Mind Node -->
+    <path
+        android:fillColor="#00ACC1"
+        android:pathData="M 54 54 m -7,0 a 7,7 0 1,0 14,0 a 7,7 0 1,0 -14,0" />
+        
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54 54 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0" />
+</vector>
